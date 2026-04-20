@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+xgboost
+requests
+datasets
+joblib
+google-generativeai
+python-dotenv
+pgeocode
+kagglehub

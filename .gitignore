@@ -1,0 +1,26 @@
+# Environments
+.env
+.env.local
+.venv
+venv
+ENV/
+
+# Data
+data/*.csv
+data/*.zip
+models/*.pkl
+models/*.json
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
